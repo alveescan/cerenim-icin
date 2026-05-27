@@ -18,7 +18,7 @@ const noTexts = [
 ];
 
 const finalMessage =
-  "Küçüklüğümüzden bu yana hep yanımda olduğun için ne olursa olsun benimle konuşmaya devam ettiğin için teşekkür ederim. Seni tüm kalbimle seviyorum ve kaybetmek istemiyorum. İyi ki sen 🩷";
+  "Şansa tanışmamıza rağmen hayatıma giren en nadide parçasın. Seni tanıdığım için çok şanslıyım birtanem. Umarım hep birlikte oluruz 🤍";
 
 function Confetti() {
   const pieces = useMemo(
